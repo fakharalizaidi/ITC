@@ -1,0 +1,23 @@
+artifact_path: file:c:/Users/fakha/itc/mlruns/0/models/m-b5712c43c8cb4f95ab22b9451aa3d797/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.13
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.12.0
+model_id: m-b5712c43c8cb4f95ab22b9451aa3d797
+model_size_bytes: 989
+model_uuid: m-b5712c43c8cb4f95ab22b9451aa3d797
+prompts: null
+run_id: e5fc2aae38d3408f8819144c0bf2f1fc
+utc_time_created: '2026-05-19 15:35:38.003116'

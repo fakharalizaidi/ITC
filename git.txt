@@ -1,0 +1,7 @@
+git status
+
+git add . 
+
+git commit -m "commit message"4
+
+git push origin main
